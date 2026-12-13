@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 🛍️ Buy or Bye
@@ -7,6 +8,16 @@
 고민되는 물건을 올리면 다른 사람들이 **투표와 댓글로 구매 결정을 도와주는** 소셜 앱입니다.
 
 </div>
+
+---
+
+## 📲 Download & Install
+
+- [BuyOrBye.apk 다운로드](https://github.com/buy-or-bye-team/Frontend/releases/download/v1.0.0/BuyOrBye.apk)
+- [Release v1.0.0](https://github.com/buy-or-bye-team/Frontend/releases/tag/v1.0.0)
+
+Android 8.0(API 26) 이상의 기기에 APK를 다운로드하여 설치하면 됩니다.
+해당 APK는 실제 Firebase 서버와 연동된 최종 제출 버전입니다.
 
 ---
 
@@ -42,7 +53,7 @@
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04D?style=flat&logo=nodedotjs&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
