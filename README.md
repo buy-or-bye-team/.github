@@ -53,7 +53,7 @@
 | 소재희 | 김주연 | 박성주 | 김보연 |
 |:---:|:---:|:---:|:---:|
 | Plan (PM) | UX/UI Design | Development | Development |
-| [@github-id](https://github.com/) | [@github-id](https://github.com/) | [@github-id](https://github.com/) | [@github-id](https://github.com/) |
+| [@sjhee21](https://github.com/) | [@kimjuyeonstella](https://github.com/) | [@seongju-p](https://github.com/) | [@qhdusblue](https://github.com/) |
 
 ---
 
